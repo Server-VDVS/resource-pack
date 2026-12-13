@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/template_chest",
+  "textures": {
+    "particle": "minecraft:block/obsidian"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1303
+      },
+      "model": "kingdomjobs:item/royal"
+    }
+  ]
+}
